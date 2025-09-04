@@ -1,0 +1,7 @@
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    display: none;
+}
+
+.card:hover .carousel-control-prev-icon, .card:hover .carousel-control-next-icon {
+    display: block;
+}

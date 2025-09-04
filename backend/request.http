@@ -1,0 +1,37 @@
+
+# get all users
+
+Get http://localhost:3001/users
+###
+
+# get user by id
+Get http://localhost:3001/users/1
+###
+
+# get all bookings
+http://localhost:3001/bookings
+###
+
+# get all bookings for a user
+GET http://localhost:3001/users/bookings
+###
+
+# Register a user
+POST http://localhost:3001/register
+content-type: application/json
+{
+    "email": "sam@gmail.com"
+    "password": "123456",
+}
+###
+
+http://localhost:3001/listing
+
+# POST http://localhost:5000/posts
+# content-type: application/json
+
+# {
+   
+#     "title": "airbnb clonedr",
+#     "Author": "jones"
+#      }
